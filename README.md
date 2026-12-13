@@ -1,6 +1,6 @@
-# Sistema de Leilão - YouTan
+# Sistema Web para Gestão de Leilões Eletrônicos de Bens Apreendidos
 
-Este é um sistema de leilão, A aplicação gerencia leilões de itens polimórficos (Veículos e Imóveis), integrando segurança, histórico de lances .
+Projeto de TCC da FATEC São José dos Campos. A aplicação gerencia leilões eletrônicos de veículos e imóveis apreendidos, integrando segurança, instituições financeiras e histórico de lances.
 
 ## 🚀 Tecnologias Utilizadas
 
@@ -11,7 +11,7 @@ Este é um sistema de leilão, A aplicação gerencia leilões de itens polimór
 - **PostgreSQL 15**: Banco de dados relacional.
 - **Flyway**: Gerenciamento de migrações e versionamento de banco de dados.
 - **Docker & Docker Compose**: Containerização completa da aplicação e do banco de dados.
-- **Hibernate (JPA)**: Mapeamento objeto-relacional com suporte a tipos polimórficos (`@ManyToAny`).
+- **Hibernate (JPA)**: Mapeamento objeto-relacional com herança `JOINED` para os bens do leilão (`ItemLeilao` → `Veiculo` / `Imovel`).
 - **Spring Security**: Controle de acesso baseado em Roles.
 
 ## 🛠️ Configuração do Banco de Dados
